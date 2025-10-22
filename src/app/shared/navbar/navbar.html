@@ -1,0 +1,26 @@
+<!-- Navbar -->
+<div class="h-full w-full">
+    <nav class="w-full mx-auto bg-white shadow">
+        <div class="container px-6 justify-between h-16 flex items-center lg:items-stretch mx-auto">
+            <div class="h-full flex items-center">
+                <div aria-label="Home" role="img" class="mr-10 flex items-center">
+                    <svg id="logo" enable-background="new 0 0 300 300" height="44" viewBox="0 0 300 300" width="43"
+                        xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                        <!-- Tu SVG aquí -->
+                    </svg>
+                    <h3 class="text-base text-gray-800 font-bold tracking-normal leading-tight ml-3 hidden lg:block">
+                        Angular From Scratch
+                    </h3>
+                </div>
+                <ul class="pr-12 xl:flex items-center h-full hidden font-medium">
+                  @for (menuOptions of menuOptions; track $index){
+                    <li class="hover:text-indigo-700 cursor-pointer h-full flex items-center text-sm text-gray-800 mx-5 tracking-normal" 
+                    routerLinkActive="border-b-3 border text-indigo-700">
+                      <a [routerLink]="menuOptions.route">{{menuOptions.label}}</a>
+                    </li>
+                  }
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
